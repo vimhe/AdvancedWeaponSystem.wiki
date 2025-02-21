@@ -7,7 +7,7 @@ Welcome to the AdvancedWeaponSystem wiki!
  3. Open Unreal Project, Open Editor -> Plugins, Find "AdvancedWeaponSystem" and Enable it.
  4.  Open example map, and run
 
-![image](https://github.com/user-attachments/assets/a38a4dc0-b2a9-482a-949b-ce84d4a14853)
+![image](https://github.com/user-attachments/assets/c7e1b51b-4b90-4fa2-8410-661e86cc167b)
 
 # How to add weapon data.
 
